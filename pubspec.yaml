@@ -1,0 +1,23 @@
+name: sti202303671_azranurfebrian_utsmobpro
+description: A Personal Journal app template for UTS Mobile Programming (NIM ganjil)
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  path_provider: ^2.0.11
+  image_picker: ^0.8.7+4
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
